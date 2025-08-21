@@ -1,0 +1,16 @@
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\HackathonQuiz.exe
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\HackathonQuiz.deps.json
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\HackathonQuiz.runtimeconfig.json
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\HackathonQuiz.runtimeconfig.dev.json
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\HackathonQuiz.dll
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\ref\HackathonQuiz.dll
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\bin\Debug\net5.0\HackathonQuiz.pdb
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.dll
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\ref\HackathonQuiz.dll
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.pdb
+C:\Users\LENOVO\source\repos\HackathonQuiz\HackathonQuiz\obj\Debug\net5.0\HackathonQuiz.genruntimeconfig.cache
